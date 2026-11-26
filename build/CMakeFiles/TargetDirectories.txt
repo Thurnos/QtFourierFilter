@@ -1,0 +1,3 @@
+/home/thurnos/Downloads/QtFourierFilter/build/CMakeFiles/QtFourierFilter.dir
+/home/thurnos/Downloads/QtFourierFilter/build/CMakeFiles/edit_cache.dir
+/home/thurnos/Downloads/QtFourierFilter/build/CMakeFiles/rebuild_cache.dir

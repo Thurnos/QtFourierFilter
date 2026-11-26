@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_QtFourierFilter_FILE /home/thurnos/Downloads/QtFourierFilter/build/QtFourierFilter)
+set(__QT_DEPLOY_TARGET_QtFourierFilter_TYPE EXECUTABLE)
